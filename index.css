@@ -1,0 +1,90 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #ffdde8, #ffc1d6);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: Arial, sans-serif;
+}
+
+.container {
+    text-align: center;
+    padding: 30px;
+    width: 90%;
+    max-width: 500px;
+}
+
+.heart {
+    font-size: 70px;
+    animation: heartbeat 1s infinite;
+}
+
+h1{
+    color: #d6336c;
+    margin: 25px 0 15px;
+    font-size: 30px;
+}
+
+
+h2{
+    color: #d6336c;
+    margin-top: 30px;
+    font-size: 22px;
+}
+
+p {
+    color: #8e3658;
+    margin-bottom: 35px;
+}
+
+.buttons {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    min-height: 70px;
+}
+
+button {
+    padding: 14px 30px;
+    border: none;
+    border-radius: 30px;
+    font-size: 17px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: transform 0.3s ease;
+}
+
+#yesBtn {
+    background: #ff4081;
+    color: white;
+    transform-origin: center;
+}
+
+#noBtn {
+    background: white;
+    color: #ff4081;
+}
+
+#result {
+    color: #d6336c;
+    margin-top: 30px;
+    font-size: 22px;
+}
+
+@keyframes heartbeat {
+    0%, 100% {
+        transform: scale(1);
+    }
+
+    50% {
+        transform: scale(1.2);
+    }
+}
